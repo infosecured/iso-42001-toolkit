@@ -1,4 +1,5 @@
-[![InfoSecured.ai](assets/infosecured-logo.png)](https://infosecured.ai/)
+<a href="https://infosecured.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://infosecured.ai/wp-content/uploads/2026/07/infosecured_logo_v2_white_safe.svg"><img alt="InfoSecured.ai" src="assets/infosecured-logo.png" width="420"></picture></a>
+
 
 # Free ISO 42001 Toolkit for Excel · v1.4.1
 
