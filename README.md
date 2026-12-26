@@ -1,5 +1,4 @@
-<a href="https://infosecured.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://infosecured.ai/wp-content/uploads/2026/07/infosecured_logo_v2_white_safe.svg"><img alt="InfoSecured.ai" src="assets/infosecured-logo.png" width="420"></picture></a>
-
+<a href="https://infosecured.ai/"><img alt="InfoSecured.ai" src="assets/infosecured-logo-banner.svg" width="420"></a>
 
 # Free ISO 42001 Toolkit for Excel · v1.4.1
 
@@ -45,7 +44,5 @@ The toolkit is independent of ISO and IEC, gives no professional opinion and doe
 [Guides and updates](https://infosecured.ai/iso-42001-toolkit/updates/) · [Tell us where you got stuck](https://infosecured.ai/iso-42001-toolkit/feedback/) · [Ask for permission](https://infosecured.ai/iso-42001-toolkit/license/#permission)
 
 ---
-
-<a href="https://infosecured.ai/"><img src="assets/infosecured-logo.png" alt="InfoSecured.ai" width="180"></a>
 
 More on AI governance and assurance: [infosecured.ai](https://infosecured.ai/)
