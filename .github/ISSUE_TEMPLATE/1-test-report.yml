@@ -1,0 +1,69 @@
+name: Test report
+description: Tell us how the toolkit worked when you ran the tasks in TESTING.md.
+title: "[Test report] "
+labels: ["test report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Use fictional examples only. Do not upload records or completed workbooks. Report security concerns privately.
+        Read [section 7 of the license](https://infosecured.ai/iso-42001-toolkit/license/#license-7) before submitting. The author may use feedback to improve and promote the toolkit without payment or credit.
+
+  - type: input
+    id: version
+    attributes:
+      label: Toolkit version
+      placeholder: v1.4.1
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Spreadsheet software, version and build
+      description: In Excel, File > Account > About Excel.
+      placeholder: Excel for Microsoft 365, Windows 11, version 2411 build 18227.20162
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Excel for Windows, Excel for Mac, Excel for the web, LibreOffice Calc, Google Sheets, Other]
+    validations:
+      required: true
+  - type: checkboxes
+    id: docs
+    attributes:
+      label: What did you use?
+      options:
+        - label: Blank Toolkit workbook
+        - label: Worked Example workbook
+        - label: Step-by-step tutorial (PDF)
+        - label: Word templates
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks run and results
+      description: List the TESTING.md task numbers, and for each one whether it matched the expected outcome.
+      placeholder: |
+        1 matched
+        5 matched
+        9 did not match: overdue actions showed 0 at 18 Dec, expected 1
+    validations:
+      required: true
+  - type: textarea
+    id: friction
+    attributes:
+      label: Where did you get stuck or confused?
+  - type: dropdown
+    id: experience
+    attributes:
+      label: Your ISO/IEC 42001 experience
+      options: [New to it, Some experience, Implemented or audited an AIMS]
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I used fictional data and included no confidential or personal information.
+          required: true
