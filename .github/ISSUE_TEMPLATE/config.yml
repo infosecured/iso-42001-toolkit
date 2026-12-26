@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feedback form (less than a minute)
+    url: https://infosecured.ai/iso-42001-toolkit/feedback/
+    about: Tell us where you got stuck. The form does not ask for a name or email.
+  - name: Usage permissions
+    url: https://infosecured.ai/iso-42001-toolkit/license/#permission
+    about: Ask before you offer the toolkit to clients, share copies or sell it.
+  - name: Security concerns
+    url: https://github.com/infosecured/iso-42001-toolkit/security/policy
+    about: Use a private channel for sensitive reports.

@@ -1,0 +1,49 @@
+name: Bug report
+description: A formula, check, link, layout or message looks wrong.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Use fictional examples only. Do not upload records or completed workbooks. Report security concerns privately.
+        Read [section 7 of the license](https://infosecured.ai/iso-42001-toolkit/license/#license-7) before submitting. The author may use feedback to improve and promote the toolkit without payment or credit.
+
+  - type: input
+    id: version
+    attributes:
+      label: Toolkit version and workbook
+      placeholder: v1.4.1, Blank Toolkit
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Spreadsheet software, version and build
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Tab and cell
+      placeholder: 35_Findings!P6
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+      description: Include any Record check message exactly as shown. A screenshot with fictional data helps.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I used fictional data and included no confidential or personal information.
+          required: true

@@ -1,0 +1,25 @@
+name: Suggestion
+description: An idea, unclear wording, a missing template or anything that would make the toolkit easier to use.
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Use fictional examples only. Do not upload records or completed workbooks. Report security concerns privately.
+        Read [section 7 of the license](https://infosecured.ai/iso-42001-toolkit/license/#license-7) before submitting. The author may use feedback to improve and promote the toolkit without payment or credit.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What problem would it solve?
+  - type: input
+    id: where
+    attributes:
+      label: Where in the toolkit (file, tab or page)?
