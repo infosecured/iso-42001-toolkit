@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you refer to this toolkit, please cite it as below."
+type: software
+title: "InfoSecured.ai ISO/IEC 42001 AI Governance Toolkit"
+version: "1.4.1"
+date-released: "2026-12-25"
+authors:
+  - family-names: "Kasymov"
+    given-names: "Sardor"
+    website: "https://www.linkedin.com/in/infosecured/"
+url: "https://infosecured.ai/iso-42001-toolkit/"
+repository-code: "https://github.com/infosecured/iso-42001-toolkit"
+license-url: "https://infosecured.ai/iso-42001-toolkit/license/"
+abstract: "Excel workbooks, Word templates and step-by-step guides for running and assessing an AI management system under ISO/IEC 42001:2023, with a worked example for a fictional bank. Free for personal use and inside an organization under the Toolkit License."
+keywords:
+  - ISO/IEC 42001
+  - ISO 42001 toolkit
+  - AI management system
+  - AIMS
+  - Statement of Applicability
+  - AI governance
+  - AI impact assessment
+  - internal audit
